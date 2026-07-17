@@ -1,0 +1,10 @@
+runtime:
+  max_node_executions: 50
+  max_clarification_cycles: 3
+  checkpoint_archive_completed: true
+  clarification_resume_node: router
+  poll_interval_ms: 1500
+  permitted_retry_nodes:
+    - router
+    - retrieval
+    - answer

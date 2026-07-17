@@ -1,0 +1,22 @@
+app:
+  name: Insurance AI Agent
+  version: "0.1.0"
+  debug: true
+
+backend:
+  host: "0.0.0.0"
+  port: 8000
+  url: "http://localhost:8000"
+
+frontend:
+  url: "http://localhost:5173"
+
+paths:
+  data: data
+  logs: logs
+  prompts: prompts
+  graphs: graphs
+  documents: documents
+  knowledge: knowledge
+  indexes: indexes
+  config: config

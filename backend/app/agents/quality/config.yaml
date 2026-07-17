@@ -1,0 +1,3 @@
+name: quality
+description: Проверка качества ответа
+enabled: true

@@ -1,0 +1,8 @@
+tasks:
+  default_priority: normal
+  allow_methodologist_close: true
+  sla_hours:
+    low: 72
+    normal: 24
+    high: 8
+    critical: 2

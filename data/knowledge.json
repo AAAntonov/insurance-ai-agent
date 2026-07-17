@@ -1,0 +1,133 @@
+[
+  {
+    "id": "know_6a52d563bd28",
+    "title": "Экспертное знание: сроки ОСАГО",
+    "text": "По практике урегулирования ОСАГО срок выплаты может быть продлён.",
+    "short_summary": "Срок может быть продлён",
+    "insurance_types": [
+      "osago"
+    ],
+    "topic": "сроки",
+    "knowledge_type": "expert_explanation",
+    "source_task_id": "task_47c9f9a1154d",
+    "source_question_id": "q_know_001",
+    "source_document_id": null,
+    "source_ids": [],
+    "article": null,
+    "paragraph": null,
+    "page": null,
+    "version": "1.0",
+    "status": "draft",
+    "effective_from": null,
+    "effective_to": null,
+    "author_id": "meth-001",
+    "approved_by": null,
+    "created_at": "2026-07-16T14:00:41.634359+00:00",
+    "updated_at": "2026-07-16T14:00:41.634359+00:00",
+    "approved_at": null,
+    "archived_at": null,
+    "supersedes_id": null,
+    "superseded_by_id": null,
+    "tags": [
+      "osago",
+      "сроки"
+    ],
+    "confidence": 0.85,
+    "metadata": {
+      "recommended_action": "create_new",
+      "target_knowledge_id": null,
+      "duplicate_candidates": [],
+      "agent_warnings": [
+        "Это экспертное разъяснение, а не нормативный документ"
+      ]
+    }
+  },
+  {
+    "id": "know_395f98a79a63",
+    "title": "Экспертное знание: КАСКО",
+    "text": "ремонт",
+    "short_summary": "ремонт",
+    "insurance_types": [
+      "kasko"
+    ],
+    "topic": "КАСКО",
+    "knowledge_type": "expert_explanation",
+    "source_task_id": "task_d51755023cdd",
+    "source_question_id": "q_f085adb15aa2",
+    "source_document_id": null,
+    "source_ids": [],
+    "article": null,
+    "paragraph": null,
+    "page": null,
+    "version": "1.0",
+    "status": "draft",
+    "effective_from": null,
+    "effective_to": null,
+    "author_id": "meth-002",
+    "approved_by": null,
+    "created_at": "2026-07-17T12:54:57.217656+00:00",
+    "updated_at": "2026-07-17T12:54:57.217656+00:00",
+    "approved_at": null,
+    "archived_at": null,
+    "supersedes_id": null,
+    "superseded_by_id": null,
+    "tags": [
+      "kasko",
+      "КАСКО"
+    ],
+    "confidence": 0.85,
+    "metadata": {
+      "recommended_action": "create_new",
+      "target_knowledge_id": null,
+      "duplicate_candidates": [],
+      "agent_warnings": [
+        "Это экспертное разъяснение, а не нормативный документ"
+      ]
+    }
+  },
+  {
+    "id": "know_f578c47042e6",
+    "title": "Экспертное знание: ОСАГО",
+    "text": "Лимит выплаты по ОСАГО - 400 тысяч рублей",
+    "short_summary": "400 тыс рублей",
+    "insurance_types": [
+      "osago"
+    ],
+    "topic": "ОСАГО",
+    "knowledge_type": "expert_explanation",
+    "source_task_id": "task_757ef38d8cc0",
+    "source_question_id": "q_fa7017787d9d",
+    "source_document_id": null,
+    "source_ids": [],
+    "article": null,
+    "paragraph": null,
+    "page": null,
+    "version": "1.0",
+    "status": "active",
+    "effective_from": null,
+    "effective_to": null,
+    "author_id": "admin-001",
+    "approved_by": "admin-001",
+    "created_at": "2026-07-17T12:55:29.859042+00:00",
+    "updated_at": "2026-07-17T12:56:40.876457+00:00",
+    "approved_at": "2026-07-17T12:56:40.807010+00:00",
+    "archived_at": null,
+    "supersedes_id": null,
+    "superseded_by_id": null,
+    "tags": [
+      "osago",
+      "ОСАГО"
+    ],
+    "confidence": 0.85,
+    "metadata": {
+      "recommended_action": "create_new",
+      "target_knowledge_id": null,
+      "duplicate_candidates": [],
+      "agent_warnings": [
+        "Это экспертное разъяснение, а не нормативный документ"
+      ],
+      "indexed_at": "2026-07-17T12:56:40.876457+00:00",
+      "index_status": "indexed"
+    }
+  }
+]

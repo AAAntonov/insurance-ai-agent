@@ -1,0 +1,50 @@
+[
+  {
+    "id": "doc-osago-001",
+    "title": "Тестовые правила ОСАГО",
+    "insurance_types": ["osago"],
+    "file_path": "documents/osago/test_osago_rules.md",
+    "file_type": "md",
+    "version": "1.0",
+    "status": "active",
+    "effective_from": "2024-01-01",
+    "effective_to": null,
+    "uploaded_at": "2026-07-16T00:00:00+00:00",
+    "updated_at": "2026-07-16T00:00:00+00:00",
+    "file_hash": "384ef22c0d741bb377670bc4d7f5fef05e51445ea9a2160d5d9f09cd45296b61",
+    "indexed_at": "2026-07-16T00:00:00+00:00",
+    "metadata": {}
+  },
+  {
+    "id": "doc-kasko-001",
+    "title": "Тестовые правила КАСКО",
+    "insurance_types": ["kasko"],
+    "file_path": "documents/kasko/test_kasko_rules.txt",
+    "file_type": "txt",
+    "version": "1.0",
+    "status": "active",
+    "effective_from": "2024-01-01",
+    "effective_to": null,
+    "uploaded_at": "2026-07-16T00:00:00+00:00",
+    "updated_at": "2026-07-16T00:00:00+00:00",
+    "file_hash": "c22d7d0f7ce5b79e52ae0ec60ec38ee853f6299c824c71238b4271d335ccf98a",
+    "indexed_at": "2026-07-16T00:00:00+00:00",
+    "metadata": {}
+  },
+  {
+    "id": "doc-dms-001",
+    "title": "Тестовые правила ДМС",
+    "insurance_types": ["dms"],
+    "file_path": "documents/dms/test_dms_rules.md",
+    "file_type": "md",
+    "version": "1.0",
+    "status": "active",
+    "effective_from": "2024-01-01",
+    "effective_to": null,
+    "uploaded_at": "2026-07-16T00:00:00+00:00",
+    "updated_at": "2026-07-16T00:00:00+00:00",
+    "file_hash": "f35eacee497ca32619c2ea960c7226b8a93e76ca1fb39e866d0de4a53ccf9d76",
+    "indexed_at": "2026-07-16T00:00:00+00:00",
+    "metadata": {}
+  }
+]

@@ -1,0 +1,7 @@
+knowledge:
+  duplicate_threshold: 0.55
+  merge_threshold: 0.80
+  update_threshold: 0.65
+  auto_create_draft: false
+  default_knowledge_type: expert_explanation
+  default_confidence: 0.85

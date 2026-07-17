@@ -1,0 +1,30 @@
+agents:
+  router:
+    model: gpt-4o-mini
+    enabled: true
+    prompt: prompts/router.md
+
+  retrieval:
+    model: gpt-4o
+    enabled: true
+    prompt: prompts/retrieval.md
+
+  answer:
+    model: gpt-4o
+    enabled: true
+    prompt: prompts/answer.md
+
+  citation:
+    model: gpt-4o-mini
+    enabled: true
+    prompt: prompts/citation.md
+
+  quality:
+    model: gpt-4o
+    enabled: true
+    prompt: prompts/quality.md
+
+  knowledge:
+    model: gpt-4o-mini
+    enabled: true
+    prompt: prompts/knowledge.md

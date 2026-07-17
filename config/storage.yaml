@@ -1,0 +1,43 @@
+vector_index:
+  engine: faiss
+  index_dir: indexes
+
+embeddings:
+  provider: openrouter
+  model: openai/text-embedding-3-small
+  api_key_env: OPENROUTER_API_KEY
+  dimensions: 384
+  timeout_seconds: 30
+
+rag:
+  chunk_size: 1000
+  chunk_overlap: 200
+  top_k: 5
+  score_threshold: 0.5
+  max_documents: 10
+  max_chunks_per_document: 100
+  default_search_mode: hybrid
+  max_results_default: 5
+
+hybrid_search:
+  semantic_weight: 0.7
+  keyword_weight: 0.3
+
+evidence:
+  min_sources: 1
+  min_score: 0.5
+  require_active: true
+
+query_expansion:
+  enabled: false
+
+answer:
+  max_sources: 10
+  max_conversation_context_chars: 4000
+  max_source_text_chars: 3000
+  max_quoted_fragment_length: 500
+
+citation:
+  require_fragment_match: true
+  require_metadata_match: false
+  min_valid_citations_for_valid: 1

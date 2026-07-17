@@ -1,0 +1,15 @@
+groups:
+  - id: osago_team
+    name: Группа методологов ОСАГО
+    insurance_types:
+      - osago
+
+  - id: kasko_team
+    name: Группа методологов КАСКО
+    insurance_types:
+      - kasko
+
+  - id: dms_team
+    name: Группа методологов ДМС
+    insurance_types:
+      - dms

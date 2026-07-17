@@ -1,0 +1,554 @@
+[
+  {
+    "id": "task_5eae8caad6aa",
+    "question_id": "q_test_001",
+    "created_at": "2026-07-17T06:12:43.963203+00:00",
+    "updated_at": "2026-07-17T06:12:43.963203+00:00",
+    "created_by": "admin-001",
+    "insurance_type": "osago",
+    "topic": "ОСАГО",
+    "methodologist_group": "osago_team",
+    "assigned_to": null,
+    "priority": "normal",
+    "status": "new",
+    "escalation_reason": "not enough evidence",
+    "quality_decision": "escalate_methodologist",
+    "quality_status": "failed",
+    "question": "Срок выплаты ОСАГО",
+    "router_summary": "route=retrieval; insurance=osago; topic=ОСАГО; confidence=high",
+    "retrieval_summary": "sufficient=False; sources=1; insufficient",
+    "answer_summary": "status=insufficient_evidence; short=Short",
+    "citation_summary": "status=invalid; verified=0; invalid=1",
+    "ai_answer": "AI answer",
+    "source_ids": [
+      "doc-1"
+    ],
+    "employee_id": "emp-001",
+    "methodologist_answer": null,
+    "methodologist_sources": [],
+    "started_at": null,
+    "answered_at": null,
+    "closed_at": null,
+    "due_at": "2026-07-18T06:12:43.963203+00:00",
+    "clarification_question": null,
+    "clarification_requested_at": null,
+    "clarification_requested_by": null,
+    "clarification_response": null,
+    "clarification_responded_at": null,
+    "comments": [],
+    "audit_log": [
+      {
+        "id": "409b930a-94ed-41ba-af77-ec00cfee9a55",
+        "timestamp": "2026-07-17T06:12:44.004206+00:00",
+        "user_id": "admin-001",
+        "user_role": "admin",
+        "action": "task_created",
+        "previous_state": {},
+        "new_state": {
+          "status": "new",
+          "methodologist_group": "osago_team"
+        },
+        "comment": null
+      }
+    ],
+    "metadata": {}
+  },
+  {
+    "id": "task_1658ff2e2eaf",
+    "question_id": "q_5fb02949610a",
+    "created_at": "2026-07-17T06:25:08.259966+00:00",
+    "updated_at": "2026-07-17T06:25:08.259966+00:00",
+    "created_by": "emp-001",
+    "insurance_type": "osago",
+    "topic": "ОСАГО",
+    "methodologist_group": "osago_team",
+    "assigned_to": null,
+    "priority": "normal",
+    "status": "new",
+    "escalation_reason": "Недостаточно подтверждённых данных. Запрос передан методологу.",
+    "quality_decision": "escalate_methodologist",
+    "quality_status": "failed",
+    "question": "Какой лимит выплаты по ОСАГО?",
+    "router_summary": "route=retrieval; insurance=osago; topic=ОСАГО; confidence=high",
+    "retrieval_summary": "sufficient=False; sources=3; Найдено 3 источников из 3 кандидатов",
+    "answer_summary": "status=insufficient_evidence; short=Недостаточно данных для ответа на основании переданных источников.",
+    "citation_summary": "status=invalid; verified=0; invalid=0",
+    "ai_answer": "Недостаточно данных для формирования ответа на основании доступных материалов.\n\nРекомендуется уточнить вопрос или обратиться к методологу.",
+    "source_ids": [
+      "doc-osago-001_0",
+      "doc-osago-001_2",
+      "doc-osago-001_1"
+    ],
+    "employee_id": "emp-001",
+    "methodologist_answer": null,
+    "methodologist_sources": [],
+    "started_at": null,
+    "answered_at": null,
+    "closed_at": null,
+    "due_at": "2026-07-18T06:25:08.259966+00:00",
+    "clarification_question": null,
+    "clarification_requested_at": null,
+    "clarification_requested_by": null,
+    "clarification_response": null,
+    "clarification_responded_at": null,
+    "comments": [],
+    "audit_log": [
+      {
+        "id": "11c1756d-fc9f-4f0e-9b7e-901669cb01bb",
+        "timestamp": "2026-07-17T06:25:08.268741+00:00",
+        "user_id": "emp-001",
+        "user_role": "employee",
+        "action": "task_created",
+        "previous_state": {},
+        "new_state": {
+          "status": "new",
+          "methodologist_group": "osago_team"
+        },
+        "comment": null
+      }
+    ],
+    "metadata": {
+      "runtime_run_id": "1824009c-a65e-4e81-8c61-298c1b16bc1d"
+    }
+  },
+  {
+    "id": "task_3012aa1ac78e",
+    "question_id": "q_353d1001dcc8",
+    "created_at": "2026-07-17T06:44:05.774902+00:00",
+    "updated_at": "2026-07-17T06:44:05.774902+00:00",
+    "created_by": "emp-001",
+    "insurance_type": "osago",
+    "topic": "ОСАГО",
+    "methodologist_group": "osago_team",
+    "assigned_to": null,
+    "priority": "normal",
+    "status": "new",
+    "escalation_reason": "Недостаточно подтверждённых данных. Запрос передан методологу.",
+    "quality_decision": "escalate_methodologist",
+    "quality_status": "failed",
+    "question": "Лимит выплаты по ОСАГО?",
+    "router_summary": "route=retrieval; insurance=osago; topic=ОСАГО; confidence=high",
+    "retrieval_summary": "sufficient=False; sources=3; Найдено 3 источников из 3 кандидатов",
+    "answer_summary": "status=insufficient_evidence; short=Недостаточно данных для ответа на основании переданных источников.",
+    "citation_summary": "status=invalid; verified=0; invalid=0",
+    "ai_answer": "Недостаточно данных для формирования ответа на основании доступных материалов.\n\nРекомендуется уточнить вопрос или обратиться к методологу.",
+    "source_ids": [
+      "doc-osago-001_0",
+      "doc-osago-001_2",
+      "doc-osago-001_1"
+    ],
+    "employee_id": "emp-001",
+    "methodologist_answer": null,
+    "methodologist_sources": [],
+    "started_at": null,
+    "answered_at": null,
+    "closed_at": null,
+    "due_at": "2026-07-18T06:44:05.774902+00:00",
+    "clarification_question": null,
+    "clarification_requested_at": null,
+    "clarification_requested_by": null,
+    "clarification_response": null,
+    "clarification_responded_at": null,
+    "comments": [],
+    "audit_log": [
+      {
+        "id": "a53592f5-9ecb-43eb-824c-e2dcbb6ea00b",
+        "timestamp": "2026-07-17T06:44:05.785815+00:00",
+        "user_id": "emp-001",
+        "user_role": "employee",
+        "action": "task_created",
+        "previous_state": {},
+        "new_state": {
+          "status": "new",
+          "methodologist_group": "osago_team"
+        },
+        "comment": null
+      }
+    ],
+    "metadata": {
+      "runtime_run_id": "426fa44e-c3d0-49b1-a75b-508d5eaa787b"
+    }
+  },
+  {
+    "id": "task_a3c0526e4fb0",
+    "question_id": "q_94fb1b369c85",
+    "created_at": "2026-07-17T06:44:34.355299+00:00",
+    "updated_at": "2026-07-17T06:44:34.355299+00:00",
+    "created_by": "emp-001",
+    "insurance_type": "osago",
+    "topic": "ОСАГО",
+    "methodologist_group": "osago_team",
+    "assigned_to": null,
+    "priority": "normal",
+    "status": "new",
+    "escalation_reason": "Недостаточно подтверждённых данных. Запрос передан методологу.",
+    "quality_decision": "escalate_methodologist",
+    "quality_status": "failed",
+    "question": "Какой лимит выплаты осаго",
+    "router_summary": "route=retrieval; insurance=osago; topic=ОСАГО; confidence=high",
+    "retrieval_summary": "sufficient=False; sources=3; Найдено 3 источников из 3 кандидатов",
+    "answer_summary": "status=insufficient_evidence; short=Недостаточно данных для ответа на основании переданных источников.",
+    "citation_summary": "status=invalid; verified=0; invalid=0",
+    "ai_answer": "Недостаточно данных для формирования ответа на основании доступных материалов.\n\nРекомендуется уточнить вопрос или обратиться к методологу.",
+    "source_ids": [
+      "doc-osago-001_0",
+      "doc-osago-001_1",
+      "doc-osago-001_2"
+    ],
+    "employee_id": "emp-001",
+    "methodologist_answer": null,
+    "methodologist_sources": [],
+    "started_at": null,
+    "answered_at": null,
+    "closed_at": null,
+    "due_at": "2026-07-18T06:44:34.355299+00:00",
+    "clarification_question": null,
+    "clarification_requested_at": null,
+    "clarification_requested_by": null,
+    "clarification_response": null,
+    "clarification_responded_at": null,
+    "comments": [],
+    "audit_log": [
+      {
+        "id": "fd582b27-eea2-433b-8fb3-9271af4d4f96",
+        "timestamp": "2026-07-17T06:44:34.368222+00:00",
+        "user_id": "emp-001",
+        "user_role": "employee",
+        "action": "task_created",
+        "previous_state": {},
+        "new_state": {
+          "status": "new",
+          "methodologist_group": "osago_team"
+        },
+        "comment": null
+      }
+    ],
+    "metadata": {
+      "runtime_run_id": "5d4f3436-4499-4af5-b021-fafe279c9c7d"
+    }
+  },
+  {
+    "id": "task_46b6204baf0a",
+    "question_id": "q_4214b4751174",
+    "created_at": "2026-07-17T06:45:40.594178+00:00",
+    "updated_at": "2026-07-17T06:45:40.594178+00:00",
+    "created_by": "emp-001",
+    "insurance_type": "kasko",
+    "topic": "КАСКО",
+    "methodologist_group": "kasko_team",
+    "assigned_to": null,
+    "priority": "normal",
+    "status": "new",
+    "escalation_reason": "Недостаточно подтверждённых данных. Запрос передан методологу.",
+    "quality_decision": "escalate_methodologist",
+    "quality_status": "failed",
+    "question": "какая форма возмещения по КАСКО?",
+    "router_summary": "route=retrieval; insurance=kasko; topic=КАСКО; confidence=high",
+    "retrieval_summary": "sufficient=False; sources=5; Найдено 5 источников из 5 кандидатов",
+    "answer_summary": "status=insufficient_evidence; short=Недостаточно данных для ответа на основании переданных источников.",
+    "citation_summary": "status=invalid; verified=0; invalid=0",
+    "ai_answer": "Недостаточно данных для формирования ответа на основании доступных материалов.\n\nРекомендуется уточнить вопрос или обратиться к методологу.",
+    "source_ids": [
+      "doc-kasko-001_0",
+      "doc-kasko-001_3",
+      "doc-kasko-001_4",
+      "doc-kasko-001_2",
+      "doc-kasko-001_1"
+    ],
+    "employee_id": "emp-001",
+    "methodologist_answer": null,
+    "methodologist_sources": [],
+    "started_at": null,
+    "answered_at": null,
+    "closed_at": null,
+    "due_at": "2026-07-18T06:45:40.594178+00:00",
+    "clarification_question": null,
+    "clarification_requested_at": null,
+    "clarification_requested_by": null,
+    "clarification_response": null,
+    "clarification_responded_at": null,
+    "comments": [],
+    "audit_log": [
+      {
+        "id": "f632634f-c520-4bcd-8d62-e293eb0633d5",
+        "timestamp": "2026-07-17T06:45:40.613303+00:00",
+        "user_id": "emp-001",
+        "user_role": "employee",
+        "action": "task_created",
+        "previous_state": {},
+        "new_state": {
+          "status": "new",
+          "methodologist_group": "kasko_team"
+        },
+        "comment": null
+      }
+    ],
+    "metadata": {
+      "runtime_run_id": "aa2c6279-b6d1-45a8-bbf2-d76dc4ea663a"
+    }
+  },
+  {
+    "id": "task_d51755023cdd",
+    "question_id": "q_f085adb15aa2",
+    "created_at": "2026-07-17T06:46:27.782220+00:00",
+    "updated_at": "2026-07-17T12:54:57.231426+00:00",
+    "created_by": "emp-001",
+    "insurance_type": "kasko",
+    "topic": "КАСКО",
+    "methodologist_group": "kasko_team",
+    "assigned_to": "meth-002",
+    "priority": "normal",
+    "status": "answered",
+    "escalation_reason": "Недостаточно подтверждённых данных. Запрос передан методологу.",
+    "quality_decision": "escalate_methodologist",
+    "quality_status": "failed",
+    "question": "какая форма возмещения по КАСКО",
+    "router_summary": "route=retrieval; insurance=kasko; topic=КАСКО; confidence=high",
+    "retrieval_summary": "sufficient=False; sources=5; Найдено 5 источников из 5 кандидатов",
+    "answer_summary": "status=insufficient_evidence; short=Недостаточно данных для ответа на основании переданных источников.",
+    "citation_summary": "status=invalid; verified=0; invalid=0",
+    "ai_answer": "Недостаточно данных для формирования ответа на основании доступных материалов.\n\nРекомендуется уточнить вопрос или обратиться к методологу.",
+    "source_ids": [
+      "doc-kasko-001_0",
+      "doc-kasko-001_1",
+      "doc-kasko-001_4",
+      "doc-kasko-001_2",
+      "doc-kasko-001_3"
+    ],
+    "employee_id": "emp-001",
+    "methodologist_answer": {
+      "answer": "ремонт",
+      "short_answer": "ремонт",
+      "sources": [],
+      "expert_comment": "",
+      "is_expert_opinion": true,
+      "requires_knowledge_update": false,
+      "knowledge_candidate_title": null,
+      "knowledge_candidate_summary": null,
+      "used_source_ids": [],
+      "draft": false,
+      "submitted_at": "2026-07-17T12:54:54.556704+00:00"
+    },
+    "methodologist_sources": [],
+    "started_at": "2026-07-17T12:54:43.801073+00:00",
+    "answered_at": "2026-07-17T12:54:54.556704+00:00",
+    "closed_at": null,
+    "due_at": "2026-07-18T06:46:27.782220+00:00",
+    "clarification_question": null,
+    "clarification_requested_at": null,
+    "clarification_requested_by": null,
+    "clarification_response": null,
+    "clarification_responded_at": null,
+    "comments": [],
+    "audit_log": [
+      {
+        "id": "e3b4bbe0-6f05-4e15-a251-cc0f110652d3",
+        "timestamp": "2026-07-17T06:46:27.794764+00:00",
+        "user_id": "emp-001",
+        "user_role": "employee",
+        "action": "task_created",
+        "previous_state": {},
+        "new_state": {
+          "status": "new",
+          "methodologist_group": "kasko_team"
+        },
+        "comment": null
+      },
+      {
+        "id": "a62376d2-619d-47ae-998a-1949b546964e",
+        "timestamp": "2026-07-17T12:54:43.801123+00:00",
+        "user_id": "meth-002",
+        "user_role": "methodologist",
+        "action": "task_claimed",
+        "previous_state": {
+          "status": "new",
+          "assigned_to": null
+        },
+        "new_state": {
+          "status": "in_progress",
+          "assigned_to": "meth-002"
+        },
+        "comment": null
+      },
+      {
+        "id": "dfc2b0ef-2fb3-41fe-bdbb-5203f8fd3d56",
+        "timestamp": "2026-07-17T12:54:54.557610+00:00",
+        "user_id": "meth-002",
+        "user_role": "methodologist",
+        "action": "answer_submitted",
+        "previous_state": {
+          "status": "in_progress"
+        },
+        "new_state": {
+          "status": "answered"
+        },
+        "comment": null
+      }
+    ],
+    "metadata": {
+      "runtime_run_id": "573da4b3-29f5-4db8-9f3d-ed205aa2882e",
+      "knowledge_candidate_id": "know_395f98a79a63"
+    }
+  },
+  {
+    "id": "task_757ef38d8cc0",
+    "question_id": "q_fa7017787d9d",
+    "created_at": "2026-07-17T12:52:17.485710+00:00",
+    "updated_at": "2026-07-17T12:56:40.816771+00:00",
+    "created_by": "emp-001",
+    "insurance_type": "osago",
+    "topic": "ОСАГО",
+    "methodologist_group": "osago_team",
+    "assigned_to": "meth-001",
+    "priority": "normal",
+    "status": "answered",
+    "escalation_reason": "Недостаточно подтверждённых данных. Запрос передан методологу.",
+    "quality_decision": "escalate_methodologist",
+    "quality_status": "failed",
+    "question": "какой лимит выплаты по ОСАГО?",
+    "router_summary": "route=retrieval; insurance=osago; topic=ОСАГО; confidence=high",
+    "retrieval_summary": "sufficient=False; sources=3; Найдено 3 источников из 3 кандидатов",
+    "answer_summary": "status=insufficient_evidence; short=Недостаточно данных для ответа на основании переданных источников.",
+    "citation_summary": "status=invalid; verified=0; invalid=0",
+    "ai_answer": "Недостаточно данных для формирования ответа на основании доступных материалов.\n\nРекомендуется уточнить вопрос или обратиться к методологу.",
+    "source_ids": [
+      "doc-osago-001_0",
+      "doc-osago-001_2",
+      "doc-osago-001_1"
+    ],
+    "employee_id": "emp-001",
+    "methodologist_answer": {
+      "answer": "Лимит выплаты по ОСАГО - 400 тысяч рублей",
+      "short_answer": "400 тыс рублей",
+      "sources": [],
+      "expert_comment": "",
+      "is_expert_opinion": true,
+      "requires_knowledge_update": false,
+      "knowledge_candidate_title": null,
+      "knowledge_candidate_summary": null,
+      "used_source_ids": [],
+      "draft": false,
+      "submitted_at": "2026-07-17T12:53:46.334126+00:00"
+    },
+    "methodologist_sources": [],
+    "started_at": "2026-07-17T12:53:43.166884+00:00",
+    "answered_at": "2026-07-17T12:53:46.334126+00:00",
+    "closed_at": null,
+    "due_at": "2026-07-18T12:52:17.485710+00:00",
+    "clarification_question": null,
+    "clarification_requested_at": null,
+    "clarification_requested_by": null,
+    "clarification_response": null,
+    "clarification_responded_at": null,
+    "comments": [],
+    "audit_log": [
+      {
+        "id": "fbe9e639-752a-423c-bde8-ff0d496d9ae8",
+        "timestamp": "2026-07-17T12:52:17.500550+00:00",
+        "user_id": "emp-001",
+        "user_role": "employee",
+        "action": "task_created",
+        "previous_state": {},
+        "new_state": {
+          "status": "new",
+          "methodologist_group": "osago_team"
+        },
+        "comment": null
+      },
+      {
+        "id": "150a3b76-789f-4b5d-977a-829db13bf274",
+        "timestamp": "2026-07-17T12:53:43.166925+00:00",
+        "user_id": "meth-001",
+        "user_role": "methodologist",
+        "action": "task_claimed",
+        "previous_state": {
+          "status": "new",
+          "assigned_to": null
+        },
+        "new_state": {
+          "status": "in_progress",
+          "assigned_to": "meth-001"
+        },
+        "comment": null
+      },
+      {
+        "id": "2c422004-bede-44cf-8ca8-c8eee174e19a",
+        "timestamp": "2026-07-17T12:53:46.334303+00:00",
+        "user_id": "meth-001",
+        "user_role": "methodologist",
+        "action": "answer_submitted",
+        "previous_state": {
+          "status": "in_progress"
+        },
+        "new_state": {
+          "status": "answered"
+        },
+        "comment": null
+      }
+    ],
+    "metadata": {
+      "runtime_run_id": "975cca45-e9b2-47fa-95f6-0d14ea0fe22b",
+      "knowledge_candidate_id": "know_f578c47042e6",
+      "approved_knowledge_id": "know_f578c47042e6"
+    }
+  },
+  {
+    "id": "task_ca67ce9bc540",
+    "question_id": "q_78f0e083f003",
+    "created_at": "2026-07-17T12:58:23.517851+00:00",
+    "updated_at": "2026-07-17T12:58:23.517851+00:00",
+    "created_by": "emp-001",
+    "insurance_type": "osago",
+    "topic": "ОСАГО",
+    "methodologist_group": "osago_team",
+    "assigned_to": null,
+    "priority": "normal",
+    "status": "new",
+    "escalation_reason": "Недостаточно подтверждённых данных. Запрос передан методологу.",
+    "quality_decision": "escalate_methodologist",
+    "quality_status": "failed",
+    "question": "какой лимит выплаты по ОСАГО ?",
+    "router_summary": "route=retrieval; insurance=osago; topic=ОСАГО; confidence=high",
+    "retrieval_summary": "sufficient=False; sources=4; Найдено 4 источников из 4 кандидатов",
+    "answer_summary": "status=insufficient_evidence; short=Недостаточно данных для ответа на основании переданных источников.",
+    "citation_summary": "status=invalid; verified=0; invalid=0",
+    "ai_answer": "Недостаточно данных для формирования ответа на основании доступных материалов.\n\nРекомендуется уточнить вопрос или обратиться к методологу.",
+    "source_ids": [
+      "know_f578c47042e6_0",
+      "doc-osago-001_0",
+      "doc-osago-001_1",
+      "doc-osago-001_2"
+    ],
+    "employee_id": "emp-001",
+    "methodologist_answer": null,
+    "methodologist_sources": [],
+    "started_at": null,
+    "answered_at": null,
+    "closed_at": null,
+    "due_at": "2026-07-18T12:58:23.517851+00:00",
+    "clarification_question": null,
+    "clarification_requested_at": null,
+    "clarification_requested_by": null,
+    "clarification_response": null,
+    "clarification_responded_at": null,
+    "comments": [],
+    "audit_log": [
+      {
+        "id": "e32555a4-01ea-40e5-8aa1-44260b20144f",
+        "timestamp": "2026-07-17T12:58:23.532215+00:00",
+        "user_id": "emp-001",
+        "user_role": "employee",
+        "action": "task_created",
+        "previous_state": {},
+        "new_state": {
+          "status": "new",
+          "methodologist_group": "osago_team"
+        },
+        "comment": null
+      }
+    ],
+    "metadata": {
+      "runtime_run_id": "3e3da2bb-fb77-4074-a42d-a5e0f5c687de"
+    }
+  }
+]

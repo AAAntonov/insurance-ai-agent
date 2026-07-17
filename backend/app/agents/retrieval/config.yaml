@@ -1,0 +1,3 @@
+name: retrieval
+description: Поиск по нормативным документам (RAG)
+enabled: true

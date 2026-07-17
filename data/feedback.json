@@ -1,0 +1,17 @@
+[
+  {
+    "id": "fb1",
+    "question_id": "q_dash_1",
+    "user_id": "emp-001",
+    "rating": "positive",
+    "created_at": "2026-07-16T14:00:38.985834+00:00"
+  },
+  {
+    "id": "fb2",
+    "question_id": "q_dash_2",
+    "user_id": "emp-001",
+    "rating": "negative",
+    "reason": "incomplete",
+    "created_at": "2026-07-16T14:00:38.985834+00:00"
+  }
+]

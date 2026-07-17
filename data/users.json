@@ -1,0 +1,50 @@
+[
+  {
+    "id": "emp-001",
+    "name": "Анна Смирнова",
+    "email": "anna.smirnova@example.com",
+    "role": "employee",
+    "insurance_types": ["osago", "kasko"],
+    "active": true
+  },
+  {
+    "id": "meth-001",
+    "name": "Дмитрий Волков",
+    "email": "dmitry.volkov@example.com",
+    "role": "methodologist",
+    "insurance_types": ["osago"],
+    "active": true
+  },
+  {
+    "id": "meth-002",
+    "name": "Елена Кузнецова",
+    "email": "elena.kuznetsova@example.com",
+    "role": "methodologist",
+    "insurance_types": ["kasko"],
+    "active": true
+  },
+  {
+    "id": "meth-003",
+    "name": "Иван Петров",
+    "email": "ivan.petrov@example.com",
+    "role": "methodologist",
+    "insurance_types": ["osago"],
+    "active": true
+  },
+  {
+    "id": "admin-001",
+    "name": "Сергей Орлов",
+    "email": "sergey.orlov@example.com",
+    "role": "admin",
+    "insurance_types": ["osago", "kasko", "dms"],
+    "active": true
+  },
+  {
+    "id": "emp-inactive",
+    "name": "Неактивный Сотрудник",
+    "email": "inactive@example.com",
+    "role": "employee",
+    "insurance_types": ["osago"],
+    "active": false
+  }
+]

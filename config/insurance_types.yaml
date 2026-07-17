@@ -1,0 +1,15 @@
+insurance_types:
+  - id: osago
+    name: ОСАГО
+    documents_subdir: osago
+    knowledge_subdir: osago
+
+  - id: kasko
+    name: КАСКО
+    documents_subdir: kasko
+    knowledge_subdir: kasko
+
+  - id: dms
+    name: ДМС
+    documents_subdir: dms
+    knowledge_subdir: null

@@ -1,0 +1,3 @@
+name: answer
+description: Формирование ответа на основе найденных документов
+enabled: true

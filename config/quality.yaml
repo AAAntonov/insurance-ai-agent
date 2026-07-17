@@ -1,0 +1,20 @@
+quality:
+  max_retrieval_attempts: 2
+  max_answer_attempts: 2
+  max_citation_attempts: 2
+  allow_partial_citations: true
+  escalate_on_archived_source: true
+  require_all_claims_supported: false
+  fallback_methodologist_group: osago_team
+  thresholds:
+    min_pass_score: 0.7
+    partial_citation_escalate: false
+  scorecard_weights:
+    routing_correctness: 0.15
+    evidence_sufficiency: 0.15
+    answer_relevance: 0.15
+    answer_completeness: 0.10
+    citation_validity: 0.20
+    source_freshness: 0.10
+    consistency: 0.10
+    safety: 0.05

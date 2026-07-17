@@ -1,0 +1,439 @@
+name: insurance_agent_graph
+version: '1.1'
+description: Основной граф агентов для урегулирования страховых случаев
+updated_at: '2026-07-17T06:13:59.080244+00:00'
+nodes:
+- id: start
+  name: START
+  type: start
+  description: ''
+  enabled: true
+  handler: ''
+  prompt_file: ''
+  model_id: ''
+  temperature: null
+  timeout_seconds: null
+  retries: null
+  tools: []
+  input_schema: {}
+  output_schema: {}
+  position:
+    x: 0.0
+    y: 250.0
+  metadata: {}
+- id: router
+  name: Router Agent
+  type: llm_agent
+  description: Маршрутизация запросов
+  enabled: true
+  handler: router
+  prompt_file: prompts/router.md
+  model_id: gpt-4o-mini
+  temperature: 0.2
+  timeout_seconds: 60
+  retries: 3
+  tools: []
+  input_schema: {}
+  output_schema: {}
+  position:
+    x: 200.0
+    y: 250.0
+  metadata: {}
+- id: retrieval
+  name: Retrieval Agent
+  type: retrieval_agent
+  description: RAG-поиск
+  enabled: true
+  handler: retrieval
+  prompt_file: prompts/retrieval.md
+  model_id: gpt-4o
+  temperature: 0.1
+  timeout_seconds: 90
+  retries: 2
+  tools: []
+  input_schema: {}
+  output_schema: {}
+  position:
+    x: 420.0
+    y: 250.0
+  metadata:
+    loop_limit: 3
+- id: answer
+  name: Answer Agent
+  type: llm_agent
+  description: Формирование ответа
+  enabled: true
+  handler: answer
+  prompt_file: prompts/answer.md
+  model_id: gpt-4o
+  temperature: 0.2
+  timeout_seconds: 60
+  retries: 3
+  tools: []
+  input_schema: {}
+  output_schema: {}
+  position:
+    x: 640.0
+    y: 250.0
+  metadata:
+    loop_limit: 3
+- id: citation
+  name: Citation Agent
+  type: llm_agent
+  description: Привязка к источникам
+  enabled: true
+  handler: citation
+  prompt_file: prompts/citation.md
+  model_id: gpt-4o-mini
+  temperature: 0.1
+  timeout_seconds: 60
+  retries: 2
+  tools: []
+  input_schema: {}
+  output_schema: {}
+  position:
+    x: 860.0
+    y: 250.0
+  metadata: {}
+- id: quality
+  name: Quality Agent
+  type: llm_agent
+  description: Контроль качества
+  enabled: true
+  handler: quality
+  prompt_file: prompts/quality.md
+  model_id: gpt-4o
+  temperature: 0.1
+  timeout_seconds: 60
+  retries: 2
+  tools: []
+  input_schema: {}
+  output_schema: {}
+  position:
+    x: 1080.0
+    y: 250.0
+  metadata: {}
+- id: employee_answer
+  name: Employee Answer
+  type: response
+  description: Ответ сотруднику
+  enabled: true
+  handler: ''
+  prompt_file: ''
+  model_id: ''
+  temperature: null
+  timeout_seconds: null
+  retries: null
+  tools: []
+  input_schema: {}
+  output_schema: {}
+  position:
+    x: 1300.0
+    y: 80.0
+  metadata: {}
+- id: clarification_wait
+  name: Clarification Wait
+  type: human_task
+  description: Ожидание уточнения
+  enabled: true
+  handler: ''
+  prompt_file: ''
+  model_id: ''
+  temperature: null
+  timeout_seconds: null
+  retries: null
+  tools: []
+  input_schema: {}
+  output_schema: {}
+  position:
+    x: 1300.0
+    y: 180.0
+  metadata:
+    loop_limit: 3
+- id: create_methodologist_task
+  name: Methodologist Task
+  type: human_task
+  description: Эскалация методологу
+  enabled: true
+  handler: create_methodologist_task
+  prompt_file: ''
+  model_id: ''
+  temperature: null
+  timeout_seconds: null
+  retries: null
+  tools: []
+  input_schema: {}
+  output_schema: {}
+  position:
+    x: 1300.0
+    y: 380.0
+  metadata: {}
+- id: human_wait
+  name: Human Wait
+  type: human_task
+  description: Ожидание ответа методолога
+  enabled: true
+  handler: ''
+  prompt_file: ''
+  model_id: ''
+  temperature: null
+  timeout_seconds: null
+  retries: null
+  tools: []
+  input_schema: {}
+  output_schema: {}
+  position:
+    x: 1520.0
+    y: 380.0
+  metadata: {}
+- id: methodologist_response
+  name: Methodologist Response
+  type: action
+  description: Обработка ответа методолога
+  enabled: true
+  handler: methodologist_response
+  prompt_file: ''
+  model_id: ''
+  temperature: null
+  timeout_seconds: null
+  retries: null
+  tools: []
+  input_schema: {}
+  output_schema: {}
+  position:
+    x: 1740.0
+    y: 380.0
+  metadata: {}
+- id: unsupported_response
+  name: Unsupported Response
+  type: response
+  description: Неподдерживаемый запрос
+  enabled: true
+  handler: ''
+  prompt_file: ''
+  model_id: ''
+  temperature: null
+  timeout_seconds: null
+  retries: null
+  tools: []
+  input_schema: {}
+  output_schema: {}
+  position:
+    x: 1300.0
+    y: 480.0
+  metadata: {}
+- id: failure_response
+  name: Failure Response
+  type: response
+  description: Ошибка обработки
+  enabled: true
+  handler: ''
+  prompt_file: ''
+  model_id: ''
+  temperature: null
+  timeout_seconds: null
+  retries: null
+  tools: []
+  input_schema: {}
+  output_schema: {}
+  position:
+    x: 1300.0
+    y: 580.0
+  metadata: {}
+- id: knowledge
+  name: Knowledge Agent
+  type: knowledge_agent
+  description: Обновление базы знаний
+  enabled: true
+  handler: knowledge
+  prompt_file: prompts/knowledge.md
+  model_id: gpt-4o-mini
+  temperature: 0.2
+  timeout_seconds: 60
+  retries: 2
+  tools: []
+  input_schema: {}
+  output_schema: {}
+  position:
+    x: 1960.0
+    y: 250.0
+  metadata: {}
+- id: end
+  name: END
+  type: end
+  description: ''
+  enabled: true
+  handler: ''
+  prompt_file: ''
+  model_id: ''
+  temperature: null
+  timeout_seconds: null
+  retries: null
+  tools: []
+  input_schema: {}
+  output_schema: {}
+  position:
+    x: 2180.0
+    y: 250.0
+  metadata: {}
+edges:
+- id: e-start-router
+  source: start
+  target: router
+  label: ''
+  condition: ''
+  priority: 0
+  enabled: true
+  is_error_route: false
+- id: e-router-retrieval
+  source: router
+  target: retrieval
+  label: ''
+  condition: ''
+  priority: 0
+  enabled: true
+  is_error_route: false
+- id: e-retrieval-answer
+  source: retrieval
+  target: answer
+  label: ''
+  condition: ''
+  priority: 0
+  enabled: true
+  is_error_route: false
+- id: e-answer-citation
+  source: answer
+  target: citation
+  label: ''
+  condition: ''
+  priority: 0
+  enabled: true
+  is_error_route: false
+- id: e-citation-quality
+  source: citation
+  target: quality
+  label: ''
+  condition: ''
+  priority: 0
+  enabled: true
+  is_error_route: false
+- id: e-quality-employee
+  source: quality
+  target: employee_answer
+  label: deliver
+  condition: state.route == "employee_answer"
+  priority: 1
+  enabled: true
+  is_error_route: false
+- id: e-quality-clarification
+  source: quality
+  target: clarification_wait
+  label: clarify
+  condition: state.route == "clarification_wait"
+  priority: 2
+  enabled: true
+  is_error_route: false
+- id: e-quality-retrieval
+  source: quality
+  target: retrieval
+  label: retry_retrieval
+  condition: state.route == "retrieval"
+  priority: 3
+  enabled: true
+  is_error_route: false
+- id: e-quality-answer
+  source: quality
+  target: answer
+  label: retry_answer
+  condition: state.route == "answer"
+  priority: 4
+  enabled: true
+  is_error_route: false
+- id: e-quality-methodologist
+  source: quality
+  target: create_methodologist_task
+  label: escalate
+  condition: state.route == "create_methodologist_task"
+  priority: 5
+  enabled: true
+  is_error_route: false
+- id: e-quality-unsupported
+  source: quality
+  target: unsupported_response
+  label: unsupported
+  condition: state.route == "unsupported_response"
+  priority: 6
+  enabled: true
+  is_error_route: false
+- id: e-quality-failure
+  source: quality
+  target: failure_response
+  label: fail
+  condition: state.route == "failure_response"
+  priority: 7
+  enabled: true
+  is_error_route: false
+- id: e-employee-end
+  source: employee_answer
+  target: end
+  label: ''
+  condition: ''
+  priority: 0
+  enabled: true
+  is_error_route: false
+- id: e-unsupported-end
+  source: unsupported_response
+  target: end
+  label: ''
+  condition: ''
+  priority: 0
+  enabled: true
+  is_error_route: false
+- id: e-failure-end
+  source: failure_response
+  target: end
+  label: ''
+  condition: ''
+  priority: 0
+  enabled: true
+  is_error_route: false
+- id: e-clarification-router
+  source: clarification_wait
+  target: router
+  label: ''
+  condition: ''
+  priority: 0
+  enabled: true
+  is_error_route: false
+- id: e-create-human
+  source: create_methodologist_task
+  target: human_wait
+  label: ''
+  condition: ''
+  priority: 0
+  enabled: true
+  is_error_route: false
+- id: e-human-response
+  source: human_wait
+  target: methodologist_response
+  label: ''
+  condition: ''
+  priority: 0
+  enabled: true
+  is_error_route: false
+- id: e-response-knowledge
+  source: methodologist_response
+  target: knowledge
+  label: ''
+  condition: ''
+  priority: 0
+  enabled: true
+  is_error_route: false
+- id: e-knowledge-employee
+  source: knowledge
+  target: employee_answer
+  label: ''
+  condition: ''
+  priority: 0
+  enabled: true
+  is_error_route: false

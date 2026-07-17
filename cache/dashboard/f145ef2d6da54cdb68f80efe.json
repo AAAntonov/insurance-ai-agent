@@ -1,0 +1,273 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-07-17T06:13:02.942020+00:00",
+  "filter_key": "f145ef2d6da54cdb68f80efe",
+  "source_mtimes": {
+    "questions": 1784268782.7987754,
+    "tasks": 1784268782.8117766,
+    "feedback": 1784268782.825338,
+    "knowledge": 1784268782.8362148,
+    "documents": 1784268782.8543904,
+    "agent_runs": 1784268782.8646185,
+    "user_actions": 1784268764.0096824,
+    "runtime_runs": 1784268745.7885013,
+    "runtime_events": 1784268745.2963223,
+    "dashboard_cache": 1784268782.5644183
+  },
+  "bundle": {
+    "meta": {
+      "generated_at": "2026-07-17T06:13:02.940847+00:00",
+      "cache_hit": false,
+      "schema_version": "1.0",
+      "warnings": [],
+      "role_scope": "admin",
+      "filters_applied": {
+        "date_from": null,
+        "date_to": null,
+        "insurance_type": "osago",
+        "topic": null,
+        "methodologist_group": null,
+        "methodologist_id": null,
+        "run_status": null,
+        "task_status": null,
+        "answer_type": null,
+        "graph_version": null
+      }
+    },
+    "summary": {
+      "total_requests": 1,
+      "unique_employees": 1,
+      "completed_runs": 0,
+      "successful_automatic_answers": 0,
+      "escalated_to_methodologist": 2,
+      "unsupported": 0,
+      "clarification": 0,
+      "failed": 0,
+      "positive_ratings": 0,
+      "negative_ratings": 0,
+      "positive_rating_ratio": null,
+      "automatic_answer_ratio": null,
+      "avg_full_response_time_ms": null,
+      "median_full_response_time_ms": null,
+      "avg_methodologist_response_time_ms": null,
+      "open_tasks": 0,
+      "overdue_tasks": 0,
+      "active_knowledge_count": 1,
+      "active_documents_count": 1,
+      "new_knowledge_in_period": 1
+    },
+    "agents": [
+      {
+        "agent_id": "router",
+        "total_runs": 0,
+        "successful": 0,
+        "failed": 0,
+        "avg_duration_ms": null,
+        "p50_duration_ms": null,
+        "p95_duration_ms": null,
+        "mock_runs": 0,
+        "real_runs": 0,
+        "retries": 0,
+        "error_types": {},
+        "participation_in_runs": 2
+      },
+      {
+        "agent_id": "retrieval",
+        "total_runs": 0,
+        "successful": 0,
+        "failed": 0,
+        "avg_duration_ms": null,
+        "p50_duration_ms": null,
+        "p95_duration_ms": null,
+        "mock_runs": 0,
+        "real_runs": 0,
+        "retries": 0,
+        "error_types": {},
+        "participation_in_runs": 4
+      },
+      {
+        "agent_id": "answer",
+        "total_runs": 0,
+        "successful": 0,
+        "failed": 0,
+        "avg_duration_ms": null,
+        "p50_duration_ms": null,
+        "p95_duration_ms": null,
+        "mock_runs": 0,
+        "real_runs": 0,
+        "retries": 0,
+        "error_types": {},
+        "participation_in_runs": 4
+      },
+      {
+        "agent_id": "citation",
+        "total_runs": 0,
+        "successful": 0,
+        "failed": 0,
+        "avg_duration_ms": null,
+        "p50_duration_ms": null,
+        "p95_duration_ms": null,
+        "mock_runs": 0,
+        "real_runs": 0,
+        "retries": 0,
+        "error_types": {},
+        "participation_in_runs": 4
+      },
+      {
+        "agent_id": "quality",
+        "total_runs": 0,
+        "successful": 0,
+        "failed": 0,
+        "avg_duration_ms": null,
+        "p50_duration_ms": null,
+        "p95_duration_ms": null,
+        "mock_runs": 0,
+        "real_runs": 0,
+        "retries": 0,
+        "error_types": {},
+        "participation_in_runs": 4
+      },
+      {
+        "agent_id": "knowledge",
+        "total_runs": 0,
+        "successful": 0,
+        "failed": 0,
+        "avg_duration_ms": null,
+        "p50_duration_ms": null,
+        "p95_duration_ms": null,
+        "mock_runs": 0,
+        "real_runs": 0,
+        "retries": 0,
+        "error_types": {},
+        "participation_in_runs": 0
+      }
+    ],
+    "router": {
+      "by_insurance_type": {},
+      "by_route": {},
+      "confidence_distribution": {},
+      "clarification_rate": 0.0,
+      "unsupported_rate": 0.0,
+      "methodologist_route_rate": 0.0
+    },
+    "retrieval": {
+      "sufficient_evidence_rate": 0.0,
+      "avg_returned_count": null,
+      "avg_score": 0.0613,
+      "by_search_mode": {},
+      "empty_results_rate": null,
+      "top_documents": [
+        {
+          "id": "doc-osago-001",
+          "count": 6
+        }
+      ],
+      "top_knowledge": [],
+      "questions_without_sources": 0
+    },
+    "answer": {
+      "answered": 0,
+      "insufficient_evidence": 0,
+      "clarification_required": 0,
+      "needs_methodologist": 0,
+      "unsupported_claims_count": 0
+    },
+    "citation": {
+      "valid": 0,
+      "partially_valid": 0,
+      "invalid": 0,
+      "hallucinated_sources": 0,
+      "invalid_metadata_count": 0
+    },
+    "quality": {
+      "deliver_answer": 0,
+      "retry_retrieval": 0,
+      "retry_answer": 0,
+      "escalate_methodologist": 0,
+      "ask_clarification": 0,
+      "unsupported": 0,
+      "fail": 0
+    },
+    "methodologists": [],
+    "knowledge": {
+      "draft": 0,
+      "pending_review": 0,
+      "active": 1,
+      "archived": 0,
+      "rejected": 0,
+      "by_insurance_type": {
+        "osago": 1
+      },
+      "by_knowledge_type": {
+        "faq": 1
+      },
+      "new_versions": 0,
+      "duplicate_candidates_found": 0,
+      "create_decisions": 0,
+      "update_decisions": 0,
+      "merge_decisions": 0,
+      "top_used": [],
+      "unused_count": 1,
+      "expired_count": 0
+    },
+    "documents": {
+      "active": 1,
+      "archived": 0,
+      "index_errors": 0,
+      "total_chunks": 0,
+      "last_indexed_at": "2026-07-17T06:13:02.782355+00:00",
+      "top_used": [],
+      "unused_count": 1,
+      "expired_count": 0,
+      "missing_version_or_period": 0,
+      "missing_text_count": 0
+    },
+    "feedback": {
+      "positive": 0,
+      "negative": 0,
+      "by_reason": {},
+      "by_insurance_type": {},
+      "negative_details": []
+    },
+    "problem_topics": [
+      {
+        "topic": "сроки",
+        "insurance_type": "osago",
+        "escalations": 0,
+        "negative_feedback": 0,
+        "insufficient_evidence": 0,
+        "invalid_citation": 0,
+        "retries": 0,
+        "unanswered": 0,
+        "score": 0
+      }
+    ],
+    "timeseries": {
+      "requests": [
+        {
+          "period": "2026-07-17",
+          "value": 1.0,
+          "label": null
+        }
+      ],
+      "automatic_answers": [],
+      "escalations": [
+        {
+          "period": "2026-07-17",
+          "value": 1.0,
+          "label": null
+        }
+      ],
+      "ratings": [],
+      "tasks": [],
+      "knowledge": [
+        {
+          "period": "2026-07-17",
+          "value": 1.0,
+          "label": null
+        }
+      ],
+      "avg_response_time": []
+    }
+  }
+}
